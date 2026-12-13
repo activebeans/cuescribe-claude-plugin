@@ -1,0 +1,39 @@
+# CueScribe for Claude
+
+Ask Claude about the meetings, calls and lectures you have recorded with [CueScribe](https://cuescribe.net), the iPhone app that transcribes audio on your device. With this plugin Claude can find a transcript by person, date or tag, count your recordings, read a transcript in full and search what was said.
+
+## What it contains
+
+- **The CueScribe connector.** A remote MCP server (`https://mcp.cuescribe.net/mcp`) with four read-only tools: `list_transcripts`, `count_transcripts`, `get_transcript` and `search_transcripts`.
+- **A skill** that teaches Claude which tool fits which question, how to handle times and speaker names, and how to page through long transcripts.
+- **A command**, `/cuescribe:recap`, that summarises your most recent recording.
+
+## Set up
+
+1. In the CueScribe app on your iPhone, make sure iCloud Sync is on and turn on **MCP Access** in Settings. The connector refuses to start without it, and turning it off ends every connection.
+2. Install this plugin, then connect **CueScribe** from the plugin's Connectors list (or run `/mcp` in Claude Code). From the directory, install it there. To install straight from this repository in Claude Code:
+
+   ```
+   /plugin marketplace add activebeans/cuescribe-claude-plugin
+   /plugin install cuescribe@cuescribe
+   ```
+3. Approve the consent screen, then sign in with the Apple ID you use for CueScribe. Tick "Keep me signed in" on Apple's page so the connection lasts.
+4. Ask, for example: "What did we decide in my last meeting with Ana?", "How many meetings did I record each month this year?" or "Find where we talked about the budget."
+
+## What data it sends
+
+The plugin itself contains no code and stores nothing. When you ask a question, the connector signs in to **your** private iCloud database with your Apple ID, reads the transcript text and metadata that CueScribe already syncs there (titles, tags, speaker names, dates and the spoken text), and returns what the question needs to Claude. It is read-only: it cannot change or delete anything.
+
+- Audio recordings and photos never leave your device and are not reachable by the connector.
+- Segments you excluded in CueScribe are left out of what Claude receives.
+- The connector does not keep your transcripts. Claude, like any assistant you connect, handles the text it receives under its own terms.
+
+Privacy policy: <https://cuescribe.net/privacy>
+
+## Disconnecting
+
+Turn off **MCP Access** in the CueScribe app to end every connection, or remove the connector in Claude.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

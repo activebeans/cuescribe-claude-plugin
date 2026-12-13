@@ -1,0 +1,18 @@
+{
+  "name": "cuescribe",
+  "displayName": "CueScribe",
+  "version": "0.1.0",
+  "description": "Ask Claude about your CueScribe transcripts: find, count, read and search recorded meetings, calls and lectures synced to your own iCloud, read-only.",
+  "author": {
+    "name": "CueScribe",
+    "url": "https://cuescribe.net"
+  },
+  "homepage": "https://cuescribe.net",
+  "license": "MIT",
+  "keywords": ["transcripts", "meetings", "voice", "icloud", "cuescribe"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://cuescribe.net",
+  "supportUrl": "https://cuescribe.net",
+  "privacyPolicyUrl": "https://cuescribe.net/privacy",
+  "termsOfServiceUrl": "https://cuescribe.net/terms"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "cuescribe",
+  "owner": { "name": "CueScribe", "url": "https://cuescribe.net" },
+  "metadata": {
+    "description": "Claude plugins for CueScribe, the on-device transcription app."
+  },
+  "plugins": [
+    {
+      "name": "cuescribe",
+      "source": "./",
+      "description": "Ask Claude about your CueScribe transcripts: find, count, read and search recorded meetings, calls and lectures synced to your own iCloud, read-only.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["transcripts", "meetings", "voice", "icloud", "cuescribe"]
+    }
+  ]
+}

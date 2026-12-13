@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cuescribe": {
+      "type": "http",
+      "url": "https://mcp.cuescribe.net/mcp"
+    }
+  }
+}
