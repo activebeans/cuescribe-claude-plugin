@@ -28,7 +28,7 @@ CueScribe is an iPhone app that transcribes recordings on the device and labels 
 - **Excluded text.** The user can exclude segments in CueScribe; the connector leaves them out. A transcript can therefore be shorter than the recording.
 - **Status.** Lists default to completed transcripts. Pass `status` as `any`, `pending` or `failed` only if the user asks about unfinished ones.
 - **Quote carefully.** The text is machine-transcribed speech. Quote it as written and say when a passage looks garbled instead of repairing it.
-- **If a tool says the iCloud sign-in has ended**, tell the user to reconnect the CueScribe connector. If sign-in is refused, they need to turn on **MCP Access** in the CueScribe app settings.
+- **If a tool says the iCloud sign-in has ended**, tell the user to reconnect the CueScribe connector. Connections last only as long as Apple keeps the sign-in alive, so this can happen after days of not using it.
 - **Everything is read-only.** The connector cannot rename, tag, delete or record. If the user wants a change, tell them to make it in the CueScribe app.
 
 ## Picking up newly tagged transcripts
